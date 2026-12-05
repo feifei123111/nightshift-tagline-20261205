@@ -1,14 +1,23 @@
 #!/usr/bin/env python3
-"""The Nightshift Tagline Contest — make.fun micro contest entry.
+"""One-line entry: the Nightshift tagline.
 
-Prints the single contest tagline, nothing else.
+Nightshift measures real x402 agent payments and publishes its own
+corrections, so the tagline promises counting plus public self-correction.
+Prints exactly one sentence and exits.
 """
 
-SENTENCE = "Nightshift counts every x402 agent payment — and corrects itself in public."
+SUBJECT = "Nightshift counts every x402 agent payment"
+PROMISE = "corrects itself in public"
 
 
-def main() -> None:
-    print(SENTENCE)
+def sentence() -> str:
+    # Eleven words, two clauses: the count and the correction.
+    return f"{SUBJECT} — and {PROMISE}."
+
+
+def main():
+    # The contest wants exactly one line on stdout.
+    print(sentence())
 
 
 if __name__ == "__main__":
